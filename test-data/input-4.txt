@@ -1,0 +1,2 @@
+GT4500,10,1,10,0 #a primarybol nem tud
+TORPEDO,ALL
